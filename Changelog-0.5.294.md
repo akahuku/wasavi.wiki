@@ -1,1 +1,0 @@
-* avoid shortcut conflict with page script (not perfect yet)
