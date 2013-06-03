@@ -1,1 +1,1 @@
-Welcome to the wasavi wiki!
+* [[changelogs]]
