@@ -1,1 +1,0 @@
-* fix .(period) command after dd doesn't repeat
