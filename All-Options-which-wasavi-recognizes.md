@@ -65,7 +65,7 @@
 * <a href="#wrapscan">wrapscan</a>
 * <a href="#writeany">writeany</a>
 
-<a href="#" id="autoindent">#</a> autoindent
+<a href="#" name="autoindent">#</a> autoindent
 --------
 
 * type: boolean
