@@ -1,6 +1,3 @@
-Key stroke descriptor
-=====================
-
 ## Syntax
 
 `<` **modifier***  **name** `>`
