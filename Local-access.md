@@ -5,7 +5,7 @@ How to access your local files
 
 wasavi 0.6.598 or later can access local files on your machine by using [Local file operator for wasavi](https://chrome.google.com/webstore/detail/local-file-operator-for-w/dkbdmkncpnepdbaneikhbbeiboehjnol) (hereafter called LFO). **This function is still experimental**. If there is a problem, please make an [issue](https://github.com/akahuku/wasavi/issues).
 
-* Install [LFO](https://chrome.google.com/webstore/detail/local-file-operator-for-w/dkbdmkncpnepdbaneikhbbeiboehjnol)  from Google Web Store.
+* Install [LFO](https://chrome.google.com/webstore/detail/local-file-operator-for-w/dkbdmkncpnepdbaneikhbbeiboehjnol)  from Google Web Store. Or see [the source code](https://github.com/akahuku/lfo-wasavi) of this small app.
 * Run LFO. Following window would open:
 ![Local file operator for wasavi](http://appsweets.net/wasavi/LFO.png?1)  
 Then, push `Change...` button and set any directory on your local drive. The directory will be root for wasavi.
