@@ -2,3 +2,4 @@
 * [[All Options which wasavi recognizes|All-Options-which-wasavi-recognizes]]
 * [[Syntax of key stroke descriptor|Syntax-of-key-stroke-descriptor]]
 * [[How to access local files|Local-access]]
+* [[Editing "content editable" element|Editing-"content-edltable"-element]]
