@@ -20,4 +20,16 @@ This option describes how to write wasavi's buffer to target element, and can be
 * `textAndBreak` - each line of buffer is converted to text node and BR element
 * `plaintext` - whole buffer is converted to one text node
 * `html` - treat wasavi's buffer as markdown, and build HTML
+* a string can be parsed as JSON - This allows you to define the writeas value in detail for each site
+```
+set writeas='{ \
+  "http://example.com/*": "div", \
+  "http://example.net/*": [ \
+    { \
+      "selector": "#any-css-selector", \
+      "writeas": "textAndBreak" \
+    } \
+  ] \
+}'
+```
 
