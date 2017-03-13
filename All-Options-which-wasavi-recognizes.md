@@ -1,4 +1,4 @@
-** version: 0.6.513 **
+** version: 0.6.692**
 
 
 * <a href="#wasavi-option-autoindent">autoindent</a>
@@ -14,6 +14,7 @@
 * <a href="#wasavi-option-directory">directory</a>
 * <a href="#wasavi-option-edcompatible">edcompatible</a>
 * <a href="#wasavi-option-errorbells">errorbells</a>
+* <a href="#wasavi-option-esctoblur">esctoblur</a>
 * <a href="#wasavi-option-expandtab">expandtab</a>
 * <a href="#wasavi-option-exrc">exrc</a>
 * <a href="#wasavi-option-fullscreen">fullscreen</a>
@@ -28,6 +29,7 @@
 * <a href="#wasavi-option-mesg">mesg</a>
 * <a href="#wasavi-option-modified">modified</a>
 * <a href="#wasavi-option-monospace">monospace</a>
+* <a href="#wasavi-option-nrformats">nrformats</a>
 * <a href="#wasavi-option-number">number</a>
 * <a href="#wasavi-option-override">override</a>
 * <a href="#wasavi-option-paragraphs">paragraphs</a>
@@ -64,6 +66,7 @@
 * <a href="#wasavi-option-wrapmargin">wrapmargin</a>
 * <a href="#wasavi-option-wrapscan">wrapscan</a>
 * <a href="#wasavi-option-writeany">writeany</a>
+* <a href="#wasavi-option-writeas">writeas</a>
 
 <a href="#" name="wasavi-option-autoindent">#</a> autoindent
 --------
@@ -152,6 +155,12 @@
 * type: boolean
 * default value: `false`
 * abbreviation: `eb`
+
+<a href="#" name="wasavi-option-esctoblur">#</a> esctoblur
+--------
+
+* type: boolean
+* default value: `false`
 
 <a href="#" name="wasavi-option-expandtab">#</a> expandtab
 --------
@@ -243,6 +252,13 @@
 
 * type: integer (greater or equals to 0)
 * default value: `20`
+
+<a href="#" name="wasavi-option-nrformats">#</a> nrformats
+--------
+
+* type: string
+* default value: `bin,octal,hex`
+* abbreviation: `nf`
 
 <a href="#" name="wasavi-option-number">#</a> number
 --------
@@ -484,3 +500,9 @@
 * type: boolean
 * default value: `false`
 * abbreviation: `wa`
+
+<a href="#" name="wasavi-option-writeas">#</a> writeas
+--------
+
+* type: string
+* default value: ``
