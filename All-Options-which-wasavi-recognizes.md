@@ -1,4 +1,4 @@
-** version: 0.6.692**
+** version: 0.7.718**
 
 
 * <a href="#wasavi-option-autoindent">autoindent</a>
@@ -22,6 +22,7 @@
 * <a href="#wasavi-option-ignorecase">ignorecase</a>
 * <a href="#wasavi-option-iskeyword">iskeyword</a>
 * <a href="#wasavi-option-jkdenotative">jkdenotative</a>
+* <a href="#wasavi-option-launchbell">launchbell</a>
 * <a href="#wasavi-option-lines">lines</a>
 * <a href="#wasavi-option-list">list</a>
 * <a href="#wasavi-option-magic">magic</a>
@@ -61,6 +62,7 @@
 * <a href="#wasavi-option-theme">theme</a>
 * <a href="#wasavi-option-undoboundlen">undoboundlen</a>
 * <a href="#wasavi-option-undolevels">undolevels</a>
+* <a href="#wasavi-option-visualbell">visualbell</a>
 * <a href="#wasavi-option-warn">warn</a>
 * <a href="#wasavi-option-window">window</a>
 * <a href="#wasavi-option-wrapmargin">wrapmargin</a>
@@ -209,6 +211,13 @@
 * type: boolean
 * default value: `false`
 * abbreviation: `jk`
+
+<a href="#" name="wasavi-option-launchbell">#</a> launchbell
+--------
+
+* type: boolean
+* default value: `true`
+* abbreviation: `lb`
 
 <a href="#" name="wasavi-option-lines">#</a> lines
 --------
@@ -466,6 +475,13 @@
 * type: integer (greater or equals to 0)
 * default value: `20`
 * abbreviation: `ul`
+
+<a href="#" name="wasavi-option-visualbell">#</a> visualbell
+--------
+
+* type: boolean
+* default value: `false`
+* abbreviation: `vb`
 
 <a href="#" name="wasavi-option-warn">#</a> warn
 --------
