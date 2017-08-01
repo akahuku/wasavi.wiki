@@ -7,8 +7,8 @@ addive-expression := multiply-expression + multiply-expression
                      multiply-expression - multiply-expression
 
 multiply-expression := factor * factor
-                    := factor / factor
-                    := factor % factor
+                       factor / factor
+                       factor % factor
 
 factor := ( expression )
           0[xX][a-fA-F]+
