@@ -4,3 +4,4 @@
 * [[How to access local files|Local-access]]
 * [[Editing "content editable" element|Editing-"content-edltable"-element]]
 * [[Syntax of calc register|Syntax-of-calc-register]]
+* [[Syntax of map command|Syntax-of-Map-command]]
